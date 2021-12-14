@@ -1,1 +1,5 @@
-NUMBER = ("int", 0,)
+class Token:
+    NUMBER = "NUMBER"
+    PLUS = "PLUS"
+    LPAREN = "LPAREN"
+    RPAREN = "RPAREN"
